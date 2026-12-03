@@ -1,0 +1,14 @@
+
+langchain
+langchain-community
+langchain-groq
+langchain-chroma
+langchain-huggingface
+chromadb
+sentence-transformers
+torch
+transformers
+pymysql
+python-dotenv
+pypdf
+gradio
